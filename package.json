@@ -1,0 +1,28 @@
+{
+  "name": "node-red-contrib-manar",
+  "version": "1.0.0",
+  "description": "Custom Node-RED node (lab project)",
+  "node-red": {
+    "nodes": {
+      "manar": "node.js"
+    }
+  },
+  "keywords": [
+    "node-red"
+  ],
+  "homepage": "https://github.com/ManarJebali/node-red-contrib-manar#readme",
+  "bugs": {
+    "url": "https://github.com/ManarJebali/node-red-contrib-manar/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ManarJebali/node-red-contrib-manar.git"
+  },
+  "license": "Apache-2.0",
+  "author": "manar",
+  "type": "commonjs",
+  "main": "node.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
